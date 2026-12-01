@@ -14,7 +14,7 @@
     "node-fetch": "^2.6.1",
     "dotenv": "^16.4.5",
     "pino": "^8.17.0",
-    "jimp": "^0.16.1",
+    "jimp": "^1.6.1",
     "form-data": "^4.0.0",
     "fs": "^0.0.1-security",
     "@octokit/rest": "^20.0.2",
