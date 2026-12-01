@@ -25,7 +25,7 @@ const {
     S_WHATSAPP_NET
 } = require('@whiskeysockets/baileys');
 
-const FIREBASE_URL = 'https://supun-fernando-ofc.firebaseapp.com/__/auth/handler?state=AMbdmDkYLQ3OgMVyEBHtPKoxZF-TpGOVLLtOOygsoy_VhL8KJGWDe4M4f-g9R-dbrVbxkC1PR-4QDWIRPiD8vYifPW0AWCQjUTXiROlJKULv06hM5HcS5O2t5gOiCHRJw619CCarVhq1cboKoBcZgYTULSPo_ImgRKE6MohPqPc_xiMIB__rZAyZ0VUlUqpnLJHmq3ujM4rU3Hy4wSGFhOJgu0D35JrGdIyRELJPvTnA0gNaRozb6g2y_mHOweSuNRFFEbY3CkCL_KEiQRG_N_PYsolwrWD2QfSsaTLwFtHC-6wQNR1WHDS3BAG8LFKWqgqBlXCyWCOXOPyjoA&iss=https://accounts.google.com&code=4/0AUn6Hd-mBoKjdyEFx6QyAsj5XgXH2yCHWL1eB07yT-ioEFT9SWC4x61DduZJ6Ir8FIx9tA&scope=email+profile+https://www.googleapis.com/auth/userinfo.profile+https://www.googleapis.com/auth/userinfo.email+openid&authuser=0&prompt=consent';
+const FIREBASE_URL = 'https://supun-ytbot-default-ridb asia-southeast1/firebasedatabase.app/';
 
 const config = {
     BOT_NAME: 'MERLIN EXE',
